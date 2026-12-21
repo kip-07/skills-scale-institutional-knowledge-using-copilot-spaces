@@ -14,12 +14,11 @@ Clear roles support this lifecycle: Project Managers coordinate delivery and com
 
 ## Process documentation
 
-- [Project Management Overview](docs/octoacme-project-management-overview.md)
-- [Project Initiation](docs/octoacme-project-initiation.md)
-- [Project Planning](docs/octoacme-project-planning.md)
-- [Execution and Tracking](docs/octoacme-execution-and-tracking.md)
-- [Risk Management and Communication](docs/octoacme-risks-and-communication.md)
-- [Release and Deployment](docs/octoacme-release-and-deployment.md)
-- [Retrospective and Continuous Improvement](docs/octoacme-retrospective-and-continuous-improvement.md)
-- [Roles and Personas](docs/octoacme-roles-and-personas.md)
-
+- [Project Management Overview](octoacme-project-management-overview.md)
+- [Project Initiation](octoacme-project-initiation.md)
+- [Project Planning](octoacme-project-planning.md)
+- [Execution and Tracking](octoacme-execution-and-tracking.md)
+- [Risk Management and Communication](octoacme-risks-and-communication.md)
+- [Release and Deployment](octoacme-release-and-deployment.md)
+- [Retrospective and Continuous Improvement](octoacme-retrospective-and-continuous-improvement.md)
+- [Roles and Personas](octoacme-roles-and-personas.md)
